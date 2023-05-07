@@ -2,6 +2,7 @@ Para esta sección se explicaran las partes del codigo que está dentro del Maes
 
 ### Codigo MAESTRO
 <img width="674" alt="image" src="https://user-images.githubusercontent.com/71671375/236655722-c6f4e955-545b-4002-884d-d6461ae27499.png">
+
 En esta primera parte del codigo del maestro se hacen todos los import necesarios para la conexion I2C, la de poder conectarse al WIFI y tambien el de La libreria de ThingSpeak.
 
 Luego se definen el canal creado en thinkSpeak junto con la KEY para permitir la escritura o lectura en un canal privado.
@@ -10,12 +11,13 @@ En la linea 17 se espefica el tiempo maximo para que el ESP32 se pueda conectar 
 
 En la linea 24 se ejecuta el WiFi Client, para que ThingSpeak haga peticiones en el protocolo de comunicación HTTP.
 
-en la 27 se especifica cual pin será la salida para cuando el sensro sobrepasa los 30 grados.
+en la 27 se especifica cual pin será la salida para cuando el sensor sobrepasa los 30 grados.
 
 <img width="687" alt="image" src="https://user-images.githubusercontent.com/71671375/236655991-e435b514-5c26-4e71-93d8-b0dea5480eca.png">
 En la Imagen anterior se crea la función "connecto to Wifi()"
 
 <img width="475" alt="image" src="https://user-images.githubusercontent.com/71671375/236656059-86459f25-1e74-4c35-a0c6-d6c96b103b0c.png">
+
 En el setup se inicializan los pines GPI021 y el GPI22, como los SDA Y SCL respectivamente, esto forma parte de la conexión I2C , luego se colocó que el la varible led trigger sea como output. Luego se colocó cual será la frecuencia de la comunicación serial, se ejecuta la funcion connect to wifi y por ultimo se inicializa la conexion con ThingSpeak
 
 <img width="683" alt="image" src="https://user-images.githubusercontent.com/71671375/236656180-4037287b-cec8-4527-a561-ed1ff4edef99.png">

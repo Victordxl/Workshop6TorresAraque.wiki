@@ -1,1 +1,0 @@
-### Conexión I2C:

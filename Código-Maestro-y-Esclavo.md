@@ -31,5 +31,20 @@ En la linea 109, se envian todos los datos que ThingSpeak necesita para poder mo
 
 Por ultimo se coloca un delay de 3 segundos, que es lo que se demora en recibir los datos del esclavo.
 
+### Codigo ESCLAVO
 
+<img width="632" alt="image" src="https://user-images.githubusercontent.com/71671375/236656494-ee46cab2-3294-4af2-bad7-97089782fc41.png">
+En la imagen anteior se inicializan las variables que donde estarán el sensor, la variables del valor de la temperatura, el voltaje, la de conversión, y un string que que cambia los celsius a un tipo string 
 
+<img width="914" alt="image" src="https://user-images.githubusercontent.com/71671375/236656548-fc89fa4b-b934-4fc3-a917-ed16f082d88b.png">
+
+En el setup, se coloca el pin del senor como entrada, y se inicia la conexion I2C con el ESP32, que hará de rol de maestro.
+
+<img width="913" alt="image" src="https://user-images.githubusercontent.com/71671375/236656581-988da860-01f8-4532-8af2-e501370cf46d.png">
+
+Aqui se hace la lectura del pin del sensor de temperatura,y se hace la conversión de ese dato, ya que este lo recibe en milivoltios y toca pasarlo a un dato que float para que el maestro lo pueda recibir.
+
+Y se le coloca un delay de 3 segundos al igual que al maestro.
+<img width="915" alt="image" src="https://user-images.githubusercontent.com/71671375/236656849-2f1dd3c1-645d-43b2-9331-8b5c607a8d44.png">
+
+Por ultimo esta parte del codigo se encarga de enviar los datos al maestro cuando el mismo los solicita, y los envia Byte a Byte. 

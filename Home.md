@@ -1,6 +1,6 @@
-Integrantes:
-Daniel Antonio Torres Castillo 
-Victor Angel Araque Rangel
+### Integrantes:
+* Daniel Antonio Torres Castillo 
+* Victor Angel Araque Rangel
 
 
 ### Workshop # 6

@@ -1,6 +1,6 @@
 Para esta sección se explicaran las partes del codigo que está dentro del Maestro y del esclavo:
 
-### Codigo MAESTRO
+### Código MAESTRO
 <img width="674" alt="image" src="https://user-images.githubusercontent.com/71671375/236655722-c6f4e955-545b-4002-884d-d6461ae27499.png">
 
 En esta primera parte del codigo del maestro se hacen todos los import necesarios para la conexion I2C, la de poder conectarse al WIFI y tambien el de La libreria de ThingSpeak.

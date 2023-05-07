@@ -14,6 +14,7 @@ En la linea 24 se ejecuta el WiFi Client, para que ThingSpeak haga peticiones en
 en la 27 se especifica cual pin será la salida para cuando el sensor sobrepasa los 30 grados.
 
 <img width="901" alt="image" src="https://user-images.githubusercontent.com/71671375/236656900-e2f2c80b-d899-4f17-aea6-a6e757929720.png">
+funcion para la conexión a la WIFI.
 
 <img width="475" alt="image" src="https://user-images.githubusercontent.com/71671375/236656059-86459f25-1e74-4c35-a0c6-d6c96b103b0c.png">
 

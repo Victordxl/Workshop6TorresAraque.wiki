@@ -1,1 +1,1 @@
-Explicac
+Para este proyecto se realizó una primera parte de investigación sobre los controladores I2C, 

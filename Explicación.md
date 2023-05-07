@@ -9,6 +9,10 @@ Se utilizó un proyecto llamado "Simple Wire.h Communications"[2] publicado en T
 
 <img width="882" alt="image" src="https://user-images.githubusercontent.com/71671375/236654210-58c0e064-27be-4d63-9936-ea230cf1700b.png">
 
+Luego, se realizó un diagrama, el cual incluye todas las especificaciones que requiere el WorkShop.
+![image](https://user-images.githubusercontent.com/71671375/236657056-39c3cb07-17f1-42b4-ab15-1bb4b15c18d7.png)
+
+
 A partir de esto, se creo un proyecto en tinekercad con un LM35 y un con Dos arduino UNO, uno que fuera el esclavo y el otro el master. En al siguiente imagen se logra apreciar esto.
 <img width="382" alt="image" src="https://user-images.githubusercontent.com/71671375/236654310-d3914a2a-91cc-4bc1-ad8d-38a1eae1aae1.png">
 

@@ -16,7 +16,7 @@ en la 27 se especifica cual pin será la salida para cuando el sensor sobrepasa 
 <img width="901" alt="image" src="https://user-images.githubusercontent.com/71671375/236656900-e2f2c80b-d899-4f17-aea6-a6e757929720.png">
 funcion para la conexión a la WIFI.
 
-<img width="475" alt="image" src="https://user-images.githubusercontent.com/71671375/236656059-86459f25-1e74-4c35-a0c6-d6c96b103b0c.png">
+<img width="914" alt="image" src="https://user-images.githubusercontent.com/71671375/236656957-206cbca8-14a3-44ce-ac0c-0b60952caf0d.png">
 
 En el setup se inicializan los pines GPI021 y el GPI22, como los SDA Y SCL respectivamente, esto forma parte de la conexión I2C , luego se colocó que el la varible led trigger sea como output. Luego se colocó cual será la frecuencia de la comunicación serial, se ejecuta la funcion connect to wifi y por ultimo se inicializa la conexion con ThingSpeak
 
